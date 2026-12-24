@@ -1,0 +1,12 @@
+name: CHSW_app
+title: CHSW_app
+username: hudsonicus
+account: hudsonicus
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17698372
+bundleId: 12985618
+url: https://hudsonicus.shinyapps.io/CHSW_app/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
